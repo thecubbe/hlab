@@ -1,0 +1,33 @@
+{
+  "name": "Vinegar Syndrome",
+  "includeCustomFormatWhenRenaming": true,
+  "specifications": [
+    {
+      "name": "Vinegar Syndrome",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(Vinegar[ ._-]Syndrome)\\b"
+      }
+    },
+    {
+      "name": "VS",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(V-S)\\b"
+      }
+    },
+    {
+      "name": "VinSyn",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(VinSyn)\\b"
+      }
+    }
+  ]
+}
